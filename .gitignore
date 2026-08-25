@@ -1,0 +1,48 @@
+# Native build outputs
+/HermesConsole.exe
+/*.exe
+/*.obj
+/*.o
+/*.a
+/*.dll
+/*.pdb
+/*.ilk
+
+# Test/build scratch
+/__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+*.trace
+*.tmp
+*.bak
+
+# Local Hermes/runtime data
+.env
+.env.*
+!.env.example
+config.local.*
+*.local.yaml
+*.local.yml
+hermes-console-gateway.log
+hermes-console-frames.log
+
+# Editor and OS files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows reserved-name artifacts
+/nul
+/con
+/prn
+/aux
